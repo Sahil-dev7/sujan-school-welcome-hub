@@ -33,7 +33,7 @@ function ThemeToggle({ className }: { className?: string }) {
 
 function DesktopNav({ pathname }: { pathname: string }) {
   return (
-    <nav aria-label="Main" className="hidden bg-primary text-primary-foreground lg:block">
+    <nav aria-label="Main" className="hidden bg-primary text-primary-foreground dark:bg-ink dark:text-ink-foreground lg:block">
       <ul className="container-site flex items-stretch justify-between">
         <li>
           <Link
@@ -107,7 +107,7 @@ function DesktopNav({ pathname }: { pathname: string }) {
           );
         })}
         <li className="flex items-center">
-          <ThemeToggle className="h-9 w-9 text-primary-foreground hover:bg-primary-foreground/10 hover:text-gold" />
+          <ThemeToggle className="h-9 w-9 text-current hover:bg-white/10 hover:text-gold" />
         </li>
       </ul>
     </nav>
