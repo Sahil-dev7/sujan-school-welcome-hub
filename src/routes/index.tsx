@@ -32,6 +32,12 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://raw.githubusercontent.com/Sahil-dev7/sujan-school-welcome-hub/refs/heads/main/src/assets/real/classical-dance.jpg" },
+{ property: "og:image:width", content: "1920" },
+{ property: "og:image:height", content: "1080" },
+{ property: "og:url", content: "https://sujan-school-welcome-hub.pages.dev/" },
+{ name: "twitter:card", content: "summary_large_image" },
+{ name: "twitter:image", content: "https://raw.githubusercontent.com/Sahil-dev7/sujan-school-welcome-hub/refs/heads/main/src/assets/real/classical-dance.jpg" },
     ],
     scripts: [
       {
