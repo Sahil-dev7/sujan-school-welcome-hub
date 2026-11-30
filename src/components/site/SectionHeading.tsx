@@ -20,12 +20,6 @@ export function SectionHeading({
 }) {
   return (
     <div className={cn(align === "center" && "mx-auto text-center", "max-w-3xl", className)}>
-      {eyebrow && (
-        <p className={cn("eyebrow flex items-center gap-3", align === "center" && "justify-center", inverted && "text-gold")}>
-          <span className={cn("h-px w-8", inverted ? "bg-gold" : "bg-accent")} aria-hidden="true" />
-          {eyebrow}
-        </p>
-      )}
       <h2
         className={cn(
           "mt-3 text-3xl font-semibold leading-[1.1] md:text-[2.75rem]",

@@ -87,10 +87,6 @@ export function HeroSlider() {
             <div className="container-site relative flex h-full flex-col justify-center pb-16">
               {active && (
                 <div className="max-w-2xl">
-                  <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.26em] text-gold animate-rise">
-                    <span className="h-px w-10 bg-gold" aria-hidden="true" />
-                    {s.eyebrow}
-                  </p>
                   {i === 0 ? (
                     <h1 className="mt-5 text-4xl font-semibold leading-[1.04] sm:text-5xl md:text-7xl animate-rise" style={{ animationDelay: "120ms" }}>
                       {s.title}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
+import { ChevronDown, Menu, Moon, Phone, Sun, X } from "lucide-react";
 
 import { SECTIONS } from "@/content/sections";
 import { PHOTOS } from "@/lib/photos";
@@ -9,51 +9,37 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetClose, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { SocialLinks } from "./SocialIcons";
 import { Wordmark } from "./Logo";
 
-function TopBar() {
+function ThemeToggle({ className }: { className?: string }) {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    const saved = localStorage.getItem("theme") === "dark";
+    document.documentElement.classList.toggle("dark", saved);
+    setDark(saved);
+  }, []);
+  const toggle = () => {
+    const next = !dark;
+    setDark(next);
+    document.documentElement.classList.toggle("dark", next);
+    localStorage.setItem("theme", next ? "dark" : "light");
+  };
   return (
-    <div className="bg-ink text-ink-foreground">
-      <div className="container-site flex h-10 items-center justify-between gap-4 text-xs">
-        <div className="flex min-w-0 items-center gap-5">
-          <span className="hidden items-center gap-1.5 md:flex">
-            <MapPin className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-            Indore Road, Kantaphod, Dewas (M.P.) {SCHOOL.address.pin}
-          </span>
-          <span className="flex items-center gap-1.5">
-            <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-            {SCHOOL.phones.map((p, i) => (
-              <span key={p} className={cn(i > 0 && "hidden sm:inline")}>
-                {i > 0 && <span className="mx-1.5 opacity-40">/</span>}
-                <a href={telHref(p)} className="hover:text-gold">
-                  {p}
-                </a>
-              </span>
-            ))}
-          </span>
-          {SCHOOL.email && (
-            <a href={`mailto:${SCHOOL.email}`} className="hidden items-center gap-1.5 hover:text-gold lg:flex">
-              <Mail className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-              {SCHOOL.email}
-            </a>
-          )}
-        </div>
-        <SocialLinks className="shrink-0 [&_a]:h-7 [&_a]:w-7" iconClassName="h-3.5 w-3.5" />
-      </div>
-    </div>
+    <Button variant="ghost" size="icon" onClick={toggle} className={className} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}>
+      {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+    </Button>
   );
 }
 
 function DesktopNav({ pathname }: { pathname: string }) {
   return (
-    <nav aria-label="Main" className="hidden bg-primary text-primary-foreground xl:block">
+    <nav aria-label="Main" className="hidden bg-primary text-primary-foreground lg:block">
       <ul className="container-site flex items-stretch justify-between">
         <li>
           <Link
             to="/"
             className={cn(
-              "flex h-12 items-center px-2 text-[13px] font-semibold uppercase tracking-[0.08em] transition-colors hover:text-gold",
+              "flex h-12 items-center whitespace-nowrap px-1 text-[10.5px] font-semibold uppercase tracking-normal xl:px-2 xl:text-[12.5px] xl:tracking-[0.06em] transition-colors hover:text-gold",
               pathname === "/" && "text-gold",
             )}
           >
@@ -70,13 +56,13 @@ function DesktopNav({ pathname }: { pathname: string }) {
                 to="/$section"
                 params={{ section: section.slug }}
                 className={cn(
-                  "flex h-12 items-center gap-1 px-2 text-[13px] font-semibold uppercase tracking-[0.08em] transition-colors hover:text-gold group-focus-within:text-gold",
+                  "flex h-12 items-center gap-1 whitespace-nowrap px-1 text-[10.5px] font-semibold uppercase tracking-normal xl:px-2 xl:text-[12.5px] xl:tracking-[0.06em] transition-colors hover:text-gold group-focus-within:text-gold",
                   active && "text-gold",
                 )}
                 aria-haspopup="true"
               >
                 {section.title}
-                <ChevronDown className="h-3.5 w-3.5 opacity-70 transition-transform group-hover:rotate-180" aria-hidden="true" />
+                <ChevronDown className="hidden h-3.5 w-3.5 opacity-70 transition-transform group-hover:rotate-180 xl:block" aria-hidden="true" />
               </Link>
               <span
                 className={cn(
@@ -120,6 +106,9 @@ function DesktopNav({ pathname }: { pathname: string }) {
             </li>
           );
         })}
+        <li className="flex items-center">
+          <ThemeToggle className="h-9 w-9 text-primary-foreground hover:bg-primary-foreground/10 hover:text-gold" />
+        </li>
       </ul>
     </nav>
   );
@@ -130,7 +119,7 @@ function MobileNav() {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
-        <Button variant="outline" size="icon" className="xl:hidden" aria-label="Open menu">
+        <Button variant="outline" size="icon" className="lg:hidden" aria-label="Open menu">
           <Menu className="h-5 w-5" />
         </Button>
       </SheetTrigger>
@@ -224,7 +213,6 @@ export function Header() {
       >
         Skip to content
       </a>
-      <TopBar />
       <header className={cn("sticky top-0 z-50 border-b bg-background/95 backdrop-blur transition-shadow", scrolled && "shadow-soft")}>
         <div className={cn("container-site flex items-center justify-between gap-4 transition-all", scrolled ? "h-16" : "h-20 md:h-24")}>
           <Link to="/" aria-label={`${SCHOOL.name} — home`}>
@@ -241,6 +229,7 @@ export function Header() {
                 Admission Enquiry
               </Link>
             </Button>
+            <ThemeToggle className="lg:hidden" />
             <MobileNav />
           </div>
         </div>

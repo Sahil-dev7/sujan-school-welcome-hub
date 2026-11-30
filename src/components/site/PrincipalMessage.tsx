@@ -24,10 +24,7 @@ export function PrincipalMessage({ compact = false }: { compact?: boolean }) {
         <img src={PRINCIPAL_PHOTO} alt={`${SCHOOL.principal.name}, ${SCHOOL.principal.title}`} className="h-auto w-full rounded-2xl object-contain shadow-lift" />
       </Reveal>
       <Reveal delay={120}>
-        <p className="eyebrow flex items-center gap-3">
-          <span className="h-px w-8 bg-accent" aria-hidden="true" /> Principal's Message
-        </p>
-        <Quote className="mt-6 h-10 w-10 text-gold" aria-hidden="true" />
+        <Quote className=" h-10 w-10 text-gold" aria-hidden="true" />
         <div className="mt-4 space-y-4 font-display text-xl leading-relaxed text-primary md:text-2xl">
           {paragraphs.map((p) => (
             <p key={p.slice(0, 20)}>{p}</p>

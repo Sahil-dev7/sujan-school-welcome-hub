@@ -97,7 +97,6 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {SCHOOL.name}, {SCHOOL.place}. All rights reserved.
           </p>
-          <p>Photographs from the school's official Facebook page.</p>
         </div>
       </div>
     </footer>

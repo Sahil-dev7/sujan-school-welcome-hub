@@ -17,10 +17,7 @@ export function DraftTag({ className }: { className?: string }) {
 }
 
 export function PhotoNote({ className }: { className?: string }) {
-  return (
-    <p className={cn("text-xs italic text-muted-foreground", className)}>
-      Photographs from the school's official Facebook page.
-    </p>
-  );
+  void className;
+  return null;
 }
 
