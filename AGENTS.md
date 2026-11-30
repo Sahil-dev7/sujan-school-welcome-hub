@@ -31,3 +31,4 @@ use the editor.
 
 - Keep AP guidance in the content-driven Academics page registry with official College Board links; this preserves shared navigation without asserting unverified local exam policies.
 - Omit unsupplied content blocks and photo panels instead of rendering empty visual containers; this keeps public pages usable without fabricating school facts.
+- School images live as local JPG files in src/assets and are imported directly; the owner asked for real files instead of CDN pointers.

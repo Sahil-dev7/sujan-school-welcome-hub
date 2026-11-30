@@ -1,5 +1,5 @@
 import { Quote } from "lucide-react";
-import principalAsset from "@/assets/people/principal.jpeg.asset.json";
+import principalAsset from "@/assets/people/principal.jpg";
 import { SCHOOL } from "@/lib/site";
 import { DraftTag } from "./Placeholder";
 import { Reveal } from "./Reveal";
@@ -8,7 +8,7 @@ import { Reveal } from "./Reveal";
  * Principal's message. The message text is a draft — replace PRINCIPAL_MESSAGE
  * with the principal's own words, and add a photo by setting PRINCIPAL_PHOTO.
  */
-const PRINCIPAL_PHOTO = principalAsset.url;
+const PRINCIPAL_PHOTO = principalAsset;
 const PRINCIPAL_MESSAGE = [
   "Dear parents and students, welcome to The Sujan Public H.S. School.",
   "Since 2004, our school has worked to give the children of Kantaphod and the surrounding villages a sound English-medium education close to home. We believe every child has the ability to learn and to grow, and that a good school helps them discover it.",

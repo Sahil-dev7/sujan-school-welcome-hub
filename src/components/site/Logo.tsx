@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/brand/sujan-school-logo.webp.asset.json";
+import logoAsset from "@/assets/brand/sujan-school-logo.jpg";
 import { cn } from "@/lib/utils";
 
 /** Native size of the official logo file (keeps the aspect ratio exact). */
@@ -13,7 +13,7 @@ export function Crest({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex shrink-0 rounded-lg bg-logo-plate p-1 shadow-soft", className)}>
       <img
-        src={logoAsset.url}
+        src={logoAsset}
         alt="The Sujan Public School, Kantaphod — official logo"
         width={LOGO_WIDTH}
         height={LOGO_HEIGHT}
