@@ -21,10 +21,10 @@ export const SCHOOL = {
     country: "India",
   },
   phones: ["+91 93032 62253", "+91 97132 32040"],
-  email: "sahilwadhwani.sujanpublic@outlook.com",
+  email: "principal@sujanpublicschool.com",
   whatsapp: "919303262253" as string | null,
   principal: {
-    name: "Sukhveer Singh Bhatia",
+    name: "Daljeet Singh Bhatia",
     title: "Principal",
   },
   social: {

@@ -1,7 +1,6 @@
 import { Quote } from "lucide-react";
 import principalAsset from "@/assets/people/principal.jpg";
 import { SCHOOL } from "@/lib/site";
-import { DraftTag } from "./Placeholder";
 import { Reveal } from "./Reveal";
 
 /**
@@ -36,8 +35,8 @@ export function PrincipalMessage({ compact = false }: { compact?: boolean }) {
             <p className="text-sm text-muted-foreground">
               {SCHOOL.principal.title}, {SCHOOL.name}
             </p>
+            <a href={`mailto:${SCHOOL.email}`} className="mt-2 inline-block break-all text-sm text-accent hover:underline">{SCHOOL.email}</a>
           </div>
-          <DraftTag className="ml-auto" />
         </div>
       </Reveal>
     </div>

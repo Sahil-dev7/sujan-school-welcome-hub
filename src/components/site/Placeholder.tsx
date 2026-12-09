@@ -1,23 +1,10 @@
-import { PencilLine } from "lucide-react";
-import { cn } from "@/lib/utils";
-
-/** Small tag for suggested wording awaiting the school's review. */
+/** Review and photo-credit labels are intentionally omitted from public pages. */
 export function DraftTag({ className }: { className?: string }) {
-  return (
-    <span
-      className={cn(
-        "inline-flex items-center gap-1 rounded-full bg-placeholder px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-placeholder-foreground",
-        className,
-      )}
-      title="Suggested wording — for the school to review and edit"
-    >
-      <PencilLine className="h-3 w-3" aria-hidden="true" /> Draft for review
-    </span>
-  );
+  void className;
+  return null;
 }
 
 export function PhotoNote({ className }: { className?: string }) {
   void className;
   return null;
 }
-

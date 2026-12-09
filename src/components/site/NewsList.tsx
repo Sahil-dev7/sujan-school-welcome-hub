@@ -16,7 +16,6 @@ export function NewsCard({ item, index = 0 }: { item: NewsItem; index?: number }
       )}
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="rounded-full bg-secondary px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-accent">{item.category}</span>
         {item.date && <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
           <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
           {item.date}

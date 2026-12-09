@@ -64,15 +64,6 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const WHY: { title: string; text: string; icon: IconName }[] = [
-  { title: "Quality Education", text: `A structured ${SCHOOL.board} curriculum taught in English, with care for strong fundamentals.`, icon: "book" },
-  { title: "Committed Educators", text: "Teachers who guide, encourage and support every child's progress.", icon: "users" },
-  { title: "Holistic Development", text: "Character, confidence and values nurtured alongside academics.", icon: "sparkles" },
-  { title: "Sports and Activities", text: "Games, arts and celebrations as part of everyday school life.", icon: "trophy" },
-  { title: "Student-Centred Learning", text: "Lessons that invite questions, participation and curiosity.", icon: "lightbulb" },
-  { title: "Safe Learning Environment", text: "A caring, disciplined atmosphere where children feel secure.", icon: "shield" },
-];
-
 // Tiles without a `photo` show a "photo to be added" panel until the school supplies one.
 const FACILITIES: { title: string; photo?: PhotoKey; page: string }[] = [
   { title: "School Building", photo: "building", page: "infrastructure" },
@@ -183,25 +174,6 @@ function Home() {
           </div>
           <div className="mt-12">
             <Programmes />
-          </div>
-        </div>
-      </section>
-
-      {/* Why choose */}
-      <section className="relative overflow-hidden bg-ink-gradient text-ink-foreground">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[480px] w-[480px] rounded-full border border-gold/15" aria-hidden="true" />
-        <div className="pointer-events-none absolute -right-20 -top-20 h-[320px] w-[320px] rounded-full border border-gold/15" aria-hidden="true" />
-        <div className="container-site relative py-20 md:py-28">
-          <SectionHeading inverted align="center" eyebrow="Why choose us" title="An education that shapes the whole child" />
-          <div className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-ink-foreground/10 sm:grid-cols-2 lg:grid-cols-3">
-            {WHY.map((w, i) => (
-              <Reveal key={w.title} delay={(i % 3) * 90} className="group bg-ink/60 p-8 transition-colors hover:bg-ink/30">
-                <span className="font-display text-sm text-gold/70">{String(i + 1).padStart(2, "0")}</span>
-                <Icon name={w.icon} className="mt-4 h-8 w-8 text-gold transition-transform group-hover:-translate-y-1" />
-                <h3 className="mt-5 text-2xl font-semibold">{w.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-foreground/70">{w.text}</p>
-              </Reveal>
-            ))}
           </div>
         </div>
       </section>
