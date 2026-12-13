@@ -8,8 +8,8 @@ import { enquirySchema } from "./enquiry-schema";
 export const submitEnquiry = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => enquirySchema.parse(input))
   .handler(async ({ data }) => {
-    const url = process.env["SUPABASE_URL"]!;
-    const key = process.env["SUPABASE_PUBLISHABLE_KEY"]!;
+    const url = process.env["SUPABASE_URL"] || "https://zrtdvfcgepejxkgtoipl.supabase.co";
+    const key = process.env["SUPABASE_PUBLISHABLE_KEY"] || "sb_publishable_RT5K3QTZ0cfLxt6SRNQ29w_MIGK7MMO";
     const supabase = createClient<Database>(url, key, {
       auth: { persistSession: false },
       global: {

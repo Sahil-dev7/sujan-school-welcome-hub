@@ -30,10 +30,15 @@ export function Reveal({
           io.disconnect();
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+      { threshold: 0 },
     );
     io.observe(el);
-    return () => io.disconnect();
+    // Safety net: never leave content hidden on phones if the observer misses it.
+    const t = window.setTimeout(() => setVisible(true), 1200);
+    return () => {
+      io.disconnect();
+      window.clearTimeout(t);
+    };
   }, []);
 
   return (
