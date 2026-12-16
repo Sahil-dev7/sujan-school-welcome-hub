@@ -8,7 +8,7 @@ import { Reveal } from "./Reveal";
 
 export function SectionSidebar({ section, current }: { section: Section; current?: string }) {
   return (
-    <aside className="lg:sticky lg:top-44 lg:self-start">
+    <aside className="min-w-0 lg:sticky lg:top-44 lg:self-start">
       <nav aria-label={`${section.title} pages`} className="rounded-2xl border bg-card p-3 shadow-soft">
         <Link
           to="/$section"

@@ -254,3 +254,11 @@
 .animate-rise {
   animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
+
+/* Keep shared page layouts readable on narrow phones. */
+@media (max-width: 767px) {
+  #main .grid > * { min-width: 0; }
+  #main h1, #main h2, #main h3 { overflow-wrap: anywhere; }
+  #main input, #main textarea, #main [role="combobox"] { font-size: 16px; }
+  #main .space-y-20 > :not(:last-child) { margin-block-end: 3rem; }
+}

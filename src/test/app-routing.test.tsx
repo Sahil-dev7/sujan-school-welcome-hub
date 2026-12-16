@@ -17,6 +17,11 @@ describe("App routing", () => {
 });
 
 describe("Site navigation", () => {
+  it("does not resolve the removed AP exam page", async () => {
+    const { getPage, SECTIONS } = await import("@/content/sections");
+    expect(getPage("academics", "advanced-placement-program-exams")).toBeUndefined();
+    expect(SECTIONS.flatMap((s) => s.pages).some((p) => /advanced placement|\bSAT\b/i.test(p.title))).toBe(false);
+  });
   it("matches a real page for every section and sub-page in the menu", async () => {
     const { SECTIONS } = await import("@/content/sections");
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });

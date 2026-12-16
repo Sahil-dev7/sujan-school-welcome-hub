@@ -124,7 +124,7 @@ function MobileNav() {
         </Button>
       </SheetTrigger>
       <SheetContent side="right" className="w-full overflow-y-auto p-0 sm:max-w-sm [&>button]:hidden">
-        <SheetHeader className="flex flex-row items-center justify-between border-b p-4">
+        <SheetHeader className="flex flex-row items-center justify-between gap-2 border-b p-4">
           <SheetTitle className="sr-only">Site menu</SheetTitle>
           <Wordmark compact />
           <SheetClose asChild>
@@ -154,7 +154,7 @@ function MobileNav() {
                         to="/$section"
                         params={{ section: section.slug }}
                         onClick={() => setOpen(false)}
-                        className="block py-1.5 text-sm font-semibold text-accent"
+                        className="block py-3 text-sm font-semibold text-accent"
                       >
                         {section.title} overview
                       </Link>
@@ -165,7 +165,7 @@ function MobileNav() {
                           to="/$section/$page"
                           params={{ section: section.slug, page: page.slug }}
                           onClick={() => setOpen(false)}
-                          className="block py-1.5 text-sm text-foreground hover:text-accent"
+                          className="block py-3 text-sm text-foreground hover:text-accent"
                         >
                           {page.title}
                         </Link>
@@ -214,11 +214,11 @@ export function Header() {
         Skip to content
       </a>
       <header className={cn("sticky top-0 z-50 border-b bg-background/95 backdrop-blur transition-shadow", scrolled && "shadow-soft")}>
-        <div className={cn("container-site flex items-center justify-between gap-4 transition-all", scrolled ? "h-16" : "h-20 md:h-24")}>
-          <Link to="/" aria-label={`${SCHOOL.name} — home`}>
+        <div className={cn("container-site flex items-center justify-between gap-2 sm:gap-4 transition-all", scrolled ? "h-16" : "h-20 md:h-24")}>
+          <Link to="/" className="min-w-0" aria-label={`${SCHOOL.name} — home`}>
             <Wordmark compact={scrolled} />
           </Link>
-          <div className="flex items-center gap-3">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-3">
             <div className="hidden text-right text-xs leading-tight lg:block">
               <p className="font-semibold uppercase tracking-[0.14em] text-primary">{SCHOOL.board}</p>
               <p className="mt-1 text-muted-foreground">English Medium · Co-educational · Since {SCHOOL.established}</p>

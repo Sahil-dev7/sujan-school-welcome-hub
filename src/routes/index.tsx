@@ -101,7 +101,7 @@ function Home() {
             </Reveal>
             <Reveal delay={120}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Founded in {SCHOOL.established} on Indore Road in Kantaphod, our school offers English-medium education to boys and girls of
+                Founded in {SCHOOL.established} on Bijwad Road in Kantaphod, our school offers English-medium education to boys and girls of
                 Kantaphod and the surrounding villages of Tehsil Satwas, District Dewas. We follow the {SCHOOL.board} curriculum as a
                 private, unaided, co-educational school.
               </p>

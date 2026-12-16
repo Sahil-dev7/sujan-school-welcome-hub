@@ -18,8 +18,8 @@ export function PrincipalMessage({ compact = false }: { compact?: boolean }) {
   const paragraphs = compact ? PRINCIPAL_MESSAGE.slice(0, 2) : PRINCIPAL_MESSAGE;
   return (
     <div className="grid items-center gap-10 lg:grid-cols-[380px_1fr] lg:gap-16">
-      <Reveal className="relative mx-auto w-full max-w-sm">
-        <div className="absolute -inset-3 -z-10 translate-x-5 translate-y-5 rounded-2xl border-2 border-gold" aria-hidden="true" />
+      <Reveal className="relative mx-auto w-full max-w-[280px] sm:max-w-sm">
+        <div className="absolute inset-0 -z-10 translate-x-2 translate-y-2 sm:-inset-3 sm:translate-x-5 sm:translate-y-5 rounded-2xl border-2 border-gold" aria-hidden="true" />
         <img src={PRINCIPAL_PHOTO} alt={`${SCHOOL.principal.name}, ${SCHOOL.principal.title}`} className="h-auto w-full rounded-2xl object-contain shadow-lift" />
       </Reveal>
       <Reveal delay={120}>

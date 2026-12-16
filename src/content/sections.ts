@@ -1,6 +1,5 @@
 import { SCHOOL } from "@/lib/site";
 import type { Section } from "./types";
-import { AP_PROGRAM_PAGE } from "./ap-program";
 
 const YEARS = new Date().getFullYear() - SCHOOL.established;
 
@@ -29,7 +28,7 @@ export const SECTIONS: Section[] = [
             eyebrow: "Welcome",
             heading: "An English-medium school for the families of Kantaphod",
             paragraphs: [
-              `${SCHOOL.name} was established in ${SCHOOL.established} on Indore Road in Kantaphod, Tehsil Satwas, District Dewas. For ${YEARS} years the school has offered English-medium education to boys and girls from the town and surrounding villages.`,
+              `${SCHOOL.name} was established in ${SCHOOL.established} on Bijwad Road in Kantaphod, Tehsil Satwas, District Dewas. For ${YEARS} years the school has offered English-medium education to boys and girls from the town and surrounding villages.`,
               `The school follows the ${SCHOOL.board} curriculum and is a private, unaided, co-educational institution.`,
             ],
           },
@@ -48,7 +47,7 @@ export const SECTIONS: Section[] = [
             eyebrow: "Our journey",
             heading: `Serving Kantaphod since ${SCHOOL.established}`,
             paragraphs: [
-              `${SCHOOL.name} opened its doors in ${SCHOOL.established} at Ward No. 3, Indore Road, Kantaphod. It was founded to give children in the area access to English-medium schooling close to home.`,
+              `${SCHOOL.name} opened its doors in ${SCHOOL.established} at Ward No. 3, Bijwad Road, Kantaphod. It was founded to give children in the area access to English-medium schooling close to home.`,
             ],
           },
           {
@@ -163,7 +162,6 @@ export const SECTIONS: Section[] = [
     image: "prizeStage",
     overview: [{ type: "programmes" }],
     pages: [
-      AP_PROGRAM_PAGE,
       {
         slug: "overview",
         title: "Academic Overview",
@@ -329,8 +327,8 @@ export const SECTIONS: Section[] = [
             type: "imageText",
             image: "building",
             eyebrow: "Our campus",
-            heading: "On Indore Road, Kantaphod",
-            paragraphs: [`The school campus is located at Ward No. 3, Indore Road, Kantaphod, District Dewas.`],
+            heading: "On Bijwad Road, Kantaphod",
+            paragraphs: [`The school campus is located at Ward No. 3, Bijwad Road, Kantaphod, District Dewas.`],
           },
         ],
       },
@@ -741,7 +739,7 @@ export const SECTIONS: Section[] = [
     slug: "contact",
     title: "Contact Us",
     tagline: "We'd love to hear from you",
-    intro: "Visit us on Indore Road in Kantaphod, call the school office, or send us a message.",
+    intro: "Visit us on Bijwad Road in Kantaphod, call the school office, or send us a message.",
     image: "campus",
     overview: [{ type: "contactCards" }, { type: "map" }, { type: "enquiry", variant: "contact" }],
     pages: [

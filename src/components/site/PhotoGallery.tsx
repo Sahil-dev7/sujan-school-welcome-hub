@@ -43,7 +43,7 @@ export function PhotoGallery({ keys = GALLERY_ORDER, limit, showFilters = true }
               onClick={() => setFilter(c)}
               aria-pressed={filter === c}
               className={cn(
-                "rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
+                "rounded-full border min-h-11 px-4 py-2 text-sm font-medium transition-colors",
                 filter === c ? "border-primary bg-primary text-primary-foreground" : "bg-card text-foreground hover:border-accent hover:text-accent",
               )}
             >
@@ -69,7 +69,7 @@ export function PhotoGallery({ keys = GALLERY_ORDER, limit, showFilters = true }
                 className={cn("w-full object-cover transition-transform duration-700 group-hover:scale-105", ASPECTS[i % ASPECTS.length])}
                 style={{ objectPosition: p.position }}
               />
-              <span className="absolute inset-0 flex items-end bg-gradient-to-t from-ink/80 via-ink/0 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="absolute inset-0 flex items-end bg-gradient-to-t from-ink/80 via-ink/0 to-transparent p-4 opacity-100 transition-opacity duration-300 [@media(hover:hover)]:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">
                 <span className="flex w-full items-center justify-between text-left text-sm text-ink-foreground">
                   <span>
                     <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-gold">{p.category}</span>

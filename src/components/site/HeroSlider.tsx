@@ -52,7 +52,7 @@ export function HeroSlider() {
 
   return (
     <section
-      className="relative isolate h-[calc(100svh-7rem)] min-h-[560px] max-h-[860px] overflow-hidden bg-ink text-ink-foreground"
+      className="relative isolate h-[calc(100svh-7rem)] min-h-[540px] max-h-[860px] sm:min-h-[560px] overflow-hidden bg-ink text-ink-foreground"
       aria-roledescription="carousel"
       aria-label="Highlights"
       onMouseEnter={() => setHovering(true)}
@@ -124,8 +124,8 @@ export function HeroSlider() {
       })}
 
       <div className="absolute inset-x-0 bottom-0 z-20">
-        <div className="container-site flex items-center justify-between gap-4 pb-8">
-          <div className="flex items-center gap-2">
+        <div className="container-site flex items-center justify-between gap-2 pb-6 sm:gap-4 sm:pb-8">
+          <div className="flex items-center gap-1 sm:gap-2">
             {SLIDES.map((s, i) => (
               <button
                 key={s.photo}
@@ -135,14 +135,14 @@ export function HeroSlider() {
                 aria-current={i === index}
                 className="group flex h-8 items-center"
               >
-                <span className={cn("block h-[3px] rounded-full bg-ink-foreground/35 transition-all", i === index ? "w-12 bg-gold" : "w-6 group-hover:bg-ink-foreground/70")} />
+                <span className={cn("block h-[3px] rounded-full bg-ink-foreground/35 transition-all", i === index ? "w-7 sm:w-12 bg-gold" : "w-3 sm:w-6 group-hover:bg-ink-foreground/70")} />
               </button>
             ))}
-            <span className="ml-3 font-display text-sm tabular-nums text-ink-foreground/70">
+            <span className="ml-1 sm:ml-3 font-display text-sm tabular-nums text-ink-foreground/70">
               {String(index + 1).padStart(2, "0")} / {String(SLIDES.length).padStart(2, "0")}
             </span>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1 sm:gap-2">
             <button
               type="button"
               onClick={() => setPaused((p) => !p)}

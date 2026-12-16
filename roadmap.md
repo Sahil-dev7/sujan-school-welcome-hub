@@ -9,10 +9,13 @@
 - [x] Principal name: Daljeet Singh Bhatia
 - [ ] WhatsApp chat button using +91 9303262253
 - [ ] Remove school-supplied-content and missing-photo prompts without inventing facts
-- [ ] Add the AP Program & Exams page; school has confirmed an official offering
+- [x] Remove AP/SAT exam content and navigation at the owner’s request
 - [x] Use the newly supplied principal portrait
 - [ ] Email enquiry submissions to principal@sujanpublicschool.com — blocked until a verified sender domain is configured
 
 - [x] Remove review labels, news category pills, and the whole-child education block
 - [x] Replace the principal portrait and update the principal name and contact email throughout
 - [x] Verify the requested changes on desktop and mobile
+
+- [x] Update school address to Bijwad Road, PIN 455440 everywhere
+- [x] Check and optimize all public pages for mobile screens — 59 URLs at 320, 390 and 732px; menu, gallery, slideshow and form validation checked

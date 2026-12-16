@@ -29,7 +29,9 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- Keep AP guidance in the content-driven Academics page registry with official College Board links; this preserves shared navigation without asserting unverified local exam policies.
+- Keep removed exam pages out of the shared content registry so menus, cards and direct content lookups cannot expose them.
 - Omit unsupplied content blocks and photo panels instead of rendering empty visual containers; this keeps public pages usable without fabricating school facts.
 - School images live as local JPG files in src/assets and are imported directly; the owner asked for real files instead of CDN pointers.
 - Public form submits must not depend on browser Supabase env; attachSupabaseAuth is removed (no sign-in on this site).
+
+- Keep mobile text/grid children shrinkable and decorative portrait frames inside their container; this prevents horizontal overflow without clipping content.

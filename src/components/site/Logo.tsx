@@ -26,13 +26,13 @@ export function Crest({ className }: { className?: string }) {
 
 export function Wordmark({ inverted = false, compact = false }: { inverted?: boolean; compact?: boolean }) {
   return (
-    <span className="flex items-center gap-3">
+    <span className="flex min-w-0 items-center gap-2 sm:gap-3">
       <Crest className={compact ? "h-12" : "h-14 md:h-[4.5rem]"} />
-      <span className="flex flex-col leading-none">
+      <span className="flex min-w-0 flex-col leading-tight">
         <span
           className={cn(
             "font-display font-semibold tracking-tight",
-            compact ? "text-base md:text-lg" : "text-lg md:text-2xl",
+            compact ? "text-base md:text-lg" : "text-base sm:text-lg md:text-2xl",
             inverted ? "text-ink-foreground" : "text-primary",
           )}
         >
@@ -40,7 +40,7 @@ export function Wordmark({ inverted = false, compact = false }: { inverted?: boo
         </span>
         <span
           className={cn(
-            "mt-1 text-[10px] font-semibold uppercase tracking-[0.24em] md:text-[11px]",
+            "mt-1 text-[10px] font-semibold uppercase tracking-[0.08em] sm:tracking-[0.24em] md:text-[11px]",
             inverted ? "text-gold" : "text-accent",
           )}
         >

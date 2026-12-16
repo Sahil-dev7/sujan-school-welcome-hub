@@ -27,7 +27,7 @@ export function PageHero({
         fetchPriority="high"
       />
       <div className="absolute inset-0 -z-10 bg-hero-gradient" aria-hidden="true" />
-      <div className="container-site py-20 md:py-28">
+      <div className="container-site py-12 sm:py-20 md:py-28">
         <nav aria-label="Breadcrumb" className="animate-rise">
           <ol className="flex flex-wrap items-center gap-1.5 text-xs font-medium uppercase tracking-[0.14em] text-ink-foreground/70">
             <li>
@@ -52,7 +52,7 @@ export function PageHero({
           </ol>
         </nav>
         {eyebrow && <p className="mt-8 text-xs font-bold uppercase tracking-[0.24em] text-gold animate-rise">{eyebrow}</p>}
-        <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-[1.05] md:text-6xl animate-rise" style={{ animationDelay: "80ms" }}>
+        <h1 className="mt-3 max-w-3xl break-words text-3xl font-semibold leading-[1.12] sm:text-4xl md:text-6xl animate-rise" style={{ animationDelay: "80ms" }}>
           {title}
         </h1>
         {subtitle && (
