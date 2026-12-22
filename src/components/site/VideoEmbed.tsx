@@ -18,7 +18,7 @@ export function VideoEmbed({ videoId = SCHOOL.youtubeVideoId, title = `${SCHOOL.
       ) : (
         <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0" aria-label={`Play video: ${title}`}>
           <img
-            src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`}
+            src="/assets/hqdefault.jpg"
             alt=""
             loading="lazy"
             className="h-full w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105"

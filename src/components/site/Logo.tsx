@@ -1,5 +1,6 @@
-import logoAsset from "@/assets/brand/sujan-school-logo.jpg";
 import { cn } from "@/lib/utils";
+
+const logoAsset = "/assets/sujan-school-logo.jpg";
 
 /** Native size of the official logo file (keeps the aspect ratio exact). */
 const LOGO_WIDTH = 960;

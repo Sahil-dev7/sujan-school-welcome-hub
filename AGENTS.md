@@ -31,7 +31,7 @@ use the editor.
 
 - Keep removed exam pages out of the shared content registry so menus, cards and direct content lookups cannot expose them.
 - Omit unsupplied content blocks and photo panels instead of rendering empty visual containers; this keeps public pages usable without fabricating school facts.
-- School images live as local JPG files in src/assets and are imported directly; the owner asked for real files instead of CDN pointers.
+- School images and site icons live as original local binaries under public/assets and use root-relative /assets paths; do not use CDN pointers.
 - Public form submits must not depend on browser Supabase env; attachSupabaseAuth is removed (no sign-in on this site).
 
 - Keep mobile text/grid children shrinkable and decorative portrait frames inside their container; this prevents horizontal overflow without clipping content.
